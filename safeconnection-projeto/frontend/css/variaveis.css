@@ -1,0 +1,11 @@
+:root {
+  --preto: #000000;
+  --azul-escuro: #0D4771;
+  --azul-medio: #146AA7;
+  --azul-claro: #88BAE9;
+  --cinza: #D9D9D9;
+  --branco: #FFFFFF;
+
+  --raio-card: 16px;
+  --raio-botao: 24px;
+}

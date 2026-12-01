@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Lembretes</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar-topo">
+    <div class="logo-linha">
+      <span class="coracao"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 21c-.2 0-.4-.1-.6-.2C7.4 18.3 2 14.4 2 9.5 2 6.5 4.4 4 7.5 4c1.7 0 3.3.8 4.5 2.1C13.2 4.8 14.8 4 16.5 4 19.6 4 22 6.5 22 9.5c0 4.9-5.4 8.8-9.4 11.3-.2.1-.4.2-.6.2z"/></svg></span>
+      <span>SafeConnection</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Início</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="profissionais.html">Agendar</a></li>
+        <li><a href="lembretes.html" class="ativo">Lembretes</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="area-usuario">
+      <a href="notificacoes.html" class="sino-notificacao" title="Notificações"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="contador" id="contador-sino" style="display:none;"></span></a>
+      <span id="nome-usuario-navbar">Olá!</span>
+      <button class="btn-sair" id="btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-menu">
+    <div class="conteudo-menu">
+      <div class="saudacao">
+        <h1>Lembretes</h1>
+        <p>Receba lembretes para cuidar de você.</p>
+      </div>
+
+      <form class="form-lembrete" id="form-lembrete">
+        <input type="text" id="titulo" placeholder="Ex: Beber água" required>
+        <select id="frequencia">
+          <option value="Diario">Diário</option>
+          <option value="A cada 2 horas">A cada 2 horas</option>
+          <option value="Semanal">Semanal</option>
+          <option value="Uma vez">Uma vez</option>
+        </select>
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <div id="lista-lembretes">Carregando...</div>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/sino.js"></script>
+  <script src="js/sessao.js"></script>
+  <script src="js/lembretes.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

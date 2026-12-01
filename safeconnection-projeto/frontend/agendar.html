@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Agendar consulta</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar-topo">
+    <div class="logo-linha">
+      <span class="coracao"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 21c-.2 0-.4-.1-.6-.2C7.4 18.3 2 14.4 2 9.5 2 6.5 4.4 4 7.5 4c1.7 0 3.3.8 4.5 2.1C13.2 4.8 14.8 4 16.5 4 19.6 4 22 6.5 22 9.5c0 4.9-5.4 8.8-9.4 11.3-.2.1-.4.2-.6.2z"/></svg></span>
+      <span>SafeConnection</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Início</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="profissionais.html" class="ativo">Agendar</a></li>
+        <li><a href="lembretes.html">Lembretes</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="area-usuario">
+      <a href="notificacoes.html" class="sino-notificacao" title="Notificações"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="contador" id="contador-sino" style="display:none;"></span></a>
+      <span id="nome-usuario-navbar">Olá!</span>
+      <button class="btn-sair" id="btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-menu">
+    <div class="conteudo-menu" style="max-width:480px;">
+      <div class="card-auth" id="conteudo-agendar" style="margin: 20px auto 0;">
+        Carregando...
+      </div>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/sino.js"></script>
+  <script src="js/sessao.js"></script>
+  <script src="js/agendar.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

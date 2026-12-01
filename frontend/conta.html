@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Minha conta</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar-topo">
+    <div class="logo-linha">
+      <span class="coracao"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 21c-.2 0-.4-.1-.6-.2C7.4 18.3 2 14.4 2 9.5 2 6.5 4.4 4 7.5 4c1.7 0 3.3.8 4.5 2.1C13.2 4.8 14.8 4 16.5 4 19.6 4 22 6.5 22 9.5c0 4.9-5.4 8.8-9.4 11.3-.2.1-.4.2-.6.2z"/></svg></span>
+      <span>SafeConnection</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Início</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="profissionais.html">Agendar</a></li>
+        <li><a href="lembretes.html">Lembretes</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="area-usuario">
+      <a href="notificacoes.html" class="sino-notificacao" title="Notificações"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="contador" id="contador-sino" style="display:none;"></span></a>
+      <span id="nome-usuario-navbar">Olá!</span>
+      <button class="btn-sair" id="btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-menu">
+    <div class="conteudo-menu">
+
+      <div class="conta-topo">
+        <div class="avatar-conta" id="avatar-conta">?</div>
+        <div>
+          <h1 id="conta-nome">Minha conta</h1>
+          <p id="conta-email">Carregando...</p>
+        </div>
+      </div>
+
+      <h2 class="secao-titulo">Meus dados</h2>
+      <form class="bloco-conta" id="form-dados">
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg></span>
+          <input type="text" id="dados-nome" placeholder="Nome completo" required>
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+          <input type="date" id="dados-nascimento" placeholder="" required>
+        </div>
+        <p class="mensagem-erro" id="erro-dados"></p>
+        <p class="mensagem-sucesso" id="sucesso-dados"></p>
+        <button type="submit" class="btn-bloco btn-escuro">Salvar alterações</button>
+      </form>
+
+      <h2 class="secao-titulo">Alterar senha</h2>
+      <form class="bloco-conta" id="form-senha">
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <input type="password" id="senha-atual" placeholder="Senha atual" required>
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <input type="password" id="senha-nova" placeholder="Nova senha (mínimo 6 caracteres)" required minlength="6">
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <input type="password" id="senha-confirmar" placeholder="Confirmar nova senha" required minlength="6">
+        </div>
+        <p class="mensagem-erro" id="erro-senha"></p>
+        <p class="mensagem-sucesso" id="sucesso-senha"></p>
+        <button type="submit" class="btn-bloco btn-escuro">Alterar senha</button>
+      </form>
+
+      <h2 class="secao-titulo">Atalhos</h2>
+      <div class="lista-links-conta">
+        <a href="minhas-consultas.html"><strong>Minhas consultas</strong><span>Veja, cancele e avalie</span></a>
+        <a href="notificacoes.html"><strong>Notificações</strong><span>Novidades da sua conta</span></a>
+        <a href="lembretes.html"><strong>Lembretes</strong><span>Cuide de você no dia a dia</span></a>
+        <a href="idioma.html"><strong>Idioma</strong><span>Português (Brasil)</span></a>
+        <a href="privacidade.html"><strong>Privacidade</strong><span>Como cuidamos dos seus dados</span></a>
+        <a href="chat.html"><strong>Ajuda</strong><span>Converse com a gente</span></a>
+      </div>
+
+      <h2 class="secao-titulo">Excluir minha conta</h2>
+      <form class="bloco-conta bloco-perigo" id="form-excluir">
+        <p>Isso apaga sua conta e todos os seus dados: conversas, consultas, lembretes e notificações. Não dá para desfazer.</p>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <input type="password" id="excluir-senha" placeholder="Digite sua senha para confirmar" required>
+        </div>
+        <p class="mensagem-erro" id="erro-excluir"></p>
+        <button type="submit" class="btn-bloco btn-perigo">Excluir minha conta</button>
+      </form>
+
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/sino.js"></script>
+  <script src="js/sessao.js"></script>
+  <script src="js/conta.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Artigos</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar-topo">
+    <div class="logo-linha">
+      <span class="coracao"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 21c-.2 0-.4-.1-.6-.2C7.4 18.3 2 14.4 2 9.5 2 6.5 4.4 4 7.5 4c1.7 0 3.3.8 4.5 2.1C13.2 4.8 14.8 4 16.5 4 19.6 4 22 6.5 22 9.5c0 4.9-5.4 8.8-9.4 11.3-.2.1-.4.2-.6.2z"/></svg></span>
+      <span>SafeConnection</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Início</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="profissionais.html">Agendar</a></li>
+        <li><a href="lembretes.html">Lembretes</a></li>
+        <li><a href="artigos.html" class="ativo">Artigos</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="area-usuario">
+      <a href="notificacoes.html" class="sino-notificacao" title="Notificações"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="contador" id="contador-sino" style="display:none;"></span></a>
+      <span id="nome-usuario-navbar">Olá!</span>
+      <button class="btn-sair" id="btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-menu">
+    <div class="conteudo-menu" style="max-width: 900px;">
+      <div class="saudacao">
+        <h1>Artigos e informações</h1>
+        <p>Conteúdo de fontes oficiais sobre saúde mental, prevenção ao suicídio e valorização da vida.</p>
+      </div>
+
+      <div class="grade-artigos">
+        <div class="card-artigo">
+          <span class="tag-categoria">Setembro Amarelo</span>
+          <h3>Setembro Amarelo - campanha oficial</h3>
+          <p>Site oficial da campanha nacional de prevenção ao suicídio e valorização da vida, criada pelo CVV, CFM e ABP.</p>
+          <a href="https://www.setembroamarelo.org.br" target="_blank" rel="noopener">Acessar site oficial &#8594;</a>
+          <span class="fonte">setembroamarelo.org.br</span>
+        </div>
+
+        <div class="card-artigo">
+          <span class="tag-categoria">Apoio emocional</span>
+          <h3>Centro de Valorização da Vida (CVV)</h3>
+          <p>Apoio emocional gratuito e sigiloso, 24 horas por dia, por telefone (188), chat, e-mail e atendimento presencial.</p>
+          <a href="https://www.cvv.org.br" target="_blank" rel="noopener">Acessar site oficial &#8594;</a>
+          <span class="fonte">cvv.org.br</span>
+        </div>
+
+        <div class="card-artigo">
+          <span class="tag-categoria">Ansiedade</span>
+          <h3>Ansiedade - Biblioteca Virtual em Saúde</h3>
+          <p>Informações do Ministério da Saúde sobre o que é ansiedade, sintomas e formas de tratamento.</p>
+          <a href="https://bvsms.saude.gov.br/ansiedade/" target="_blank" rel="noopener">Ler no site do Ministério da Saúde &#8594;</a>
+          <span class="fonte">bvsms.saude.gov.br</span>
+        </div>
+
+        <div class="card-artigo">
+          <span class="tag-categoria">Ansiedade</span>
+          <h3>Transtornos de ansiedade</h3>
+          <p>Página oficial do Ministério da Saúde sobre transtornos de ansiedade dentro da política nacional de saúde mental.</p>
+          <a href="https://www.gov.br/saude/pt-br/assuntos/saude-mental/transtornos-de-ansiedade" target="_blank" rel="noopener">Ler no gov.br &#8594;</a>
+          <span class="fonte">gov.br/saude</span>
+        </div>
+
+        <div class="card-artigo">
+          <span class="tag-categoria">Prevenção</span>
+          <h3>Dia Mundial de Prevenção ao Suicídio</h3>
+          <p>10 de setembro marca o Dia Mundial de Prevenção ao Suicídio, criado pela IASP com apoio da OMS - saiba como a data se conecta ao Setembro Amarelo.</p>
+          <a href="https://www.setembroamarelo.org.br" target="_blank" rel="noopener">Saiba mais &#8594;</a>
+          <span class="fonte">setembroamarelo.org.br</span>
+        </div>
+
+        <div class="card-artigo">
+          <span class="tag-categoria">Saúde mental</span>
+          <h3>Saúde Mental e SUS</h3>
+          <p>Como funciona a rede de atenção psicossocial no Brasil (CAPS, unidades de saúde) e onde buscar acompanhamento gratuito.</p>
+          <a href="https://www.gov.br/saude/pt-br/assuntos/saude-mental" target="_blank" rel="noopener">Ler no gov.br &#8594;</a>
+          <span class="fonte">gov.br/saude</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/sino.js"></script>
+  <script src="js/sessao.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

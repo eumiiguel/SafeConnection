@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Atendendo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pagina-chat">
+    <header class="chat-header">
+      <a href="voluntario-painel.html" class="voltar" aria-label="Voltar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </a>
+      <div class="chat-info">
+        <strong id="chat-titulo">Carregando...</strong>
+        <span class="chat-status" id="chat-status-voluntario">você está atendendo</span>
+      </div>
+      <button type="button" class="btn-encerrar" id="btn-encerrar">Encerrar atendimento</button>
+    </header>
+
+    <div class="chat-mensagens" id="chat-mensagens"></div>
+
+    <form class="chat-input-linha" id="form-chat">
+      <input type="text" id="campo-mensagem" placeholder="Digite sua resposta" autocomplete="off" required>
+      <button type="submit" aria-label="Enviar">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l16-8L4 4v6l10 2-10 2z"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/voluntario-sessao.js"></script>
+  <script src="js/voluntario-chat.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

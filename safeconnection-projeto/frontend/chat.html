@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Chat 24h</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pagina-chat">
+    <header class="chat-header">
+      <a href="menu.html" class="voltar" aria-label="Voltar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </a>
+      <div class="chat-info">
+        <strong>Atendente</strong>
+        <span class="chat-status" id="chat-status">bot ativo</span>
+      </div>
+      <a href="https://meet.google.com/atr-hjuh-uup" target="_blank" rel="noopener" class="chat-cvv" title="Iniciar chamada de vídeo">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      </a>
+    </header>
+
+    <div class="chat-mensagens" id="chat-mensagens"></div>
+
+    <form class="chat-input-linha" id="form-chat">
+      <input type="text" id="campo-mensagem" placeholder="Digite algo" autocomplete="off" required>
+      <button type="submit" aria-label="Enviar">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l16-8L4 4v6l10 2-10 2z"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/sessao.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

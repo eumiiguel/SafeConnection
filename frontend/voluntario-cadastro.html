@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Cadastro de voluntário</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="pagina-auth">
+    <div class="card-auth">
+      <h1>Perfil voluntário</h1>
+      <p class="subtitulo">Conte um pouco sobre você.</p>
+
+      <form id="form-cadastro-voluntario">
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg></span>
+          <input type="text" id="nome_social" placeholder="Como você gostaria de ser chamado(a)?" required>
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <input type="email" id="email" placeholder="E-mail" required>
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+          <input type="text" id="telefone" placeholder="Telefone/WhatsApp">
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+          <input type="date" id="nascimento">
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <input type="password" id="senha" placeholder="Senha" required minlength="6">
+        </div>
+        <div class="campo">
+          <span class="icone"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <input type="password" id="confirmar-senha" placeholder="Confirmar senha" required minlength="6">
+        </div>
+
+        <label class="termos">
+          <input type="checkbox" required>
+          Confirmo que as informações fornecidas são verdadeiras e concordo com os termos de atuação como voluntário.
+        </label>
+
+        <p class="mensagem-erro" id="mensagem-erro"></p>
+        <p class="mensagem-sucesso" id="mensagem-sucesso">Cadastro enviado! Seu perfil será analisado antes da aprovação.</p>
+
+        <button type="submit" class="btn-bloco btn-escuro">Enviar cadastro para avaliação</button>
+        <a href="voluntario-login.html" class="link-menor">Já tenho cadastro</a>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/voluntario-auth.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Privacidade</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar-topo">
+    <div class="logo-linha">
+      <span class="coracao"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 21c-.2 0-.4-.1-.6-.2C7.4 18.3 2 14.4 2 9.5 2 6.5 4.4 4 7.5 4c1.7 0 3.3.8 4.5 2.1C13.2 4.8 14.8 4 16.5 4 19.6 4 22 6.5 22 9.5c0 4.9-5.4 8.8-9.4 11.3-.2.1-.4.2-.6.2z"/></svg></span>
+      <span>SafeConnection</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="menu.html">Início</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="profissionais.html">Agendar</a></li>
+        <li><a href="lembretes.html">Lembretes</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="privacidade.html" class="ativo">Privacidade</a></li>
+      </ul>
+    </nav>
+    <div class="area-usuario">
+      <a href="notificacoes.html" class="sino-notificacao" title="Notificações"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="contador" id="contador-sino" style="display:none;"></span></a>
+      <span id="nome-usuario-navbar">Olá!</span>
+      <button class="btn-sair" id="btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-menu">
+    <div class="conteudo-menu">
+      <div class="cabecalho-privacidade">
+        <h1>Sua privacidade é nossa prioridade.</h1>
+        <p>Estamos comprometidos com a proteção dos seus dados e com a transparência sobre como suas informações são coletadas, utilizadas e armazenadas.</p>
+      </div>
+
+      <details class="item-privacidade">
+        <summary>Como utilizamos seus dados?</summary>
+        <p class="corpo-privacidade">Utilizamos seus dados para permitir o acesso à plataforma, agendar consultas, enviar lembretes, melhorar sua experiência e garantir a segurança da sua conta. Nunca vendemos ou compartilhamos seus dados com terceiros para fins comerciais.</p>
+      </details>
+
+      <details class="item-privacidade">
+        <summary>Proteção das informações</summary>
+        <p class="corpo-privacidade">Adotamos medidas de segurança como criptografia de senhas, armazenamento seguro e controle de acesso para proteger seus dados contra acesso não autorizado.</p>
+      </details>
+
+      <details class="item-privacidade">
+        <summary>Confidencialidade dos atendimentos</summary>
+        <p class="corpo-privacidade">As conversas do chat de apoio e as informações das consultas são tratadas com confidencialidade. Nossos voluntários e profissionais seguem princípios éticos de sigilo.</p>
+      </details>
+
+      <details class="item-privacidade">
+        <summary>Quais dados coletamos?</summary>
+        <p class="corpo-privacidade">Coletamos dados de cadastro (nome, e-mail, data de nascimento) e informações de uso da plataforma, para oferecer uma experiência segura e personalizada.</p>
+      </details>
+
+      <details class="item-privacidade">
+        <summary>Direitos do usuário</summary>
+        <p class="corpo-privacidade">Você pode acessar, corrigir ou excluir seus dados, além de alterar suas configurações de privacidade quando desejar. Para isso, entre em contato pelo suporte.</p>
+      </details>
+
+      <details class="item-privacidade">
+        <summary>Em caso de emergência</summary>
+        <p class="corpo-privacidade">O SafeConnection oferece acesso rápido ao CVV. O atendimento do CVV segue as políticas de privacidade e sigilo da própria instituição, fora do controle desta plataforma.</p>
+      </details>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/sino.js"></script>
+  <script src="js/sessao.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

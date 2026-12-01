@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Menu</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar-topo">
+    <div class="logo-linha">
+      <span class="coracao"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 21c-.2 0-.4-.1-.6-.2C7.4 18.3 2 14.4 2 9.5 2 6.5 4.4 4 7.5 4c1.7 0 3.3.8 4.5 2.1C13.2 4.8 14.8 4 16.5 4 19.6 4 22 6.5 22 9.5c0 4.9-5.4 8.8-9.4 11.3-.2.1-.4.2-.6.2z"/></svg></span>
+      <span>SafeConnection</span>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="menu.html" class="ativo">Início</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="profissionais.html">Agendar</a></li>
+        <li><a href="lembretes.html">Lembretes</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+
+    <div class="area-usuario">
+      <a href="notificacoes.html" class="sino-notificacao" title="Notificações"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="contador" id="contador-sino" style="display:none;"></span></a>
+      <span id="nome-usuario-navbar">Olá!</span>
+      <button class="btn-sair" id="btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-menu">
+    <div class="conteudo-menu">
+
+      <div class="saudacao">
+        <h1 id="saudacao-nome">Olá!</h1>
+        <p>Como você está hoje?</p>
+      </div>
+
+      <div class="card-acao">
+        <div class="icone-card">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+        </div>
+        <div>
+          <h2>Respiração guiada</h2>
+          <p>Um minuto para respirar com calma, no seu ritmo.</p>
+          <a href="respiracao.html" class="btn-card">Começar a respirar</a>
+        </div>
+      </div>
+
+      <div class="card-acao">
+        <div class="icone-card">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5z"/></svg>
+        </div>
+        <div>
+          <h2>Chat 24h</h2>
+          <p>Converse por mensagem com um voluntário.</p>
+          <a href="chat.html" class="btn-card">Conversar agora</a>
+        </div>
+      </div>
+
+      <div class="card-acao">
+        <div class="icone-card">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        </div>
+        <div>
+          <h2>Ligação 24h</h2>
+          <p>Fale com alguém agora mesmo, estamos aqui.</p>
+          <button id="btn-iniciar-ligacao" class="btn-card" style="border:none; cursor:pointer;">Iniciar chamada</button>
+        </div>
+      </div>
+
+      <div class="card-acao card-urgente">
+        <div class="icone-card">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v4M12 17h.01"/></svg>
+        </div>
+        <div>
+          <h2>Preciso de ajuda urgente!!</h2>
+          <p>Em caso de emergência, acesse o CVV.</p>
+          <a href="https://www.cvv.org.br" target="_blank" rel="noopener" class="btn-card">Acessar o CVV</a>
+        </div>
+      </div>
+
+      <div class="card-acao">
+        <div class="icone-card">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        </div>
+        <div>
+          <h2>Agendar consulta</h2>
+          <p>Marque uma sessão com um psicólogo ou psiquiatra.</p>
+          <a href="profissionais.html" class="btn-card">Ver profissionais</a>
+          <a href="minhas-consultas.html" class="btn-card btn-card-claro">Minhas consultas</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/sino.js"></script>
+  <script src="js/sessao.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

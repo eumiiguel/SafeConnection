@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Profissional de saúde">
+  <rect width="200" height="200" fill="#dceaf6"/>
+  <path d="M58 92 C54 36 146 36 142 92 C144 120 150 140 154 162 C132 154 128 132 128 112 L72 112 C72 132 68 154 46 162 C50 140 56 120 58 92 Z" fill="#5a3a26"/>
+  <path d="M22 200 C22 152 60 138 100 138 C140 138 178 152 178 200 Z" fill="#ffffff"/>
+  <path d="M22 200 C22 152 60 138 100 138 C140 138 178 152 178 200" fill="none" stroke="#c9d6e2" stroke-width="2"/>
+  <rect x="87" y="112" width="26" height="32" rx="10" fill="#dfae88"/>
+  <polygon points="86,139 114,139 100,168" fill="#88BAE9"/>
+  <path d="M78 141 L100 168 L92 141 Z" fill="#ffffff" stroke="#c9d6e2" stroke-width="1.5"/>
+  <path d="M122 141 L100 168 L108 141 Z" fill="#ffffff" stroke="#c9d6e2" stroke-width="1.5"/>
+  <path d="M70 146 C62 178 88 190 104 176" fill="none" stroke="#0D4771" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="104" cy="176" r="6" fill="#0D4771"/>
+  <ellipse cx="100" cy="88" rx="33" ry="38" fill="#f0c7a3"/>
+  <ellipse cx="67" cy="90" rx="5" ry="9" fill="#f0c7a3"/>
+  <ellipse cx="133" cy="90" rx="5" ry="9" fill="#f0c7a3"/>
+  <path d="M66 84 C68 50 132 50 134 84 C120 68 86 66 66 84 Z" fill="#5a3a26"/>
+  
+  <circle cx="87" cy="90" r="3.2" fill="#2b2b2b"/>
+  <circle cx="113" cy="90" r="3.2" fill="#2b2b2b"/>
+  <path d="M91 106 Q100 113 109 106" fill="none" stroke="#5b2a1e" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

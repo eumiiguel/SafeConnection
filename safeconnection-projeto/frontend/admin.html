@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeConnection - Admin</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/variaveis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar-topo">
+    <div class="logo-linha">
+      <span class="coracao"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 21c-.2 0-.4-.1-.6-.2C7.4 18.3 2 14.4 2 9.5 2 6.5 4.4 4 7.5 4c1.7 0 3.3.8 4.5 2.1C13.2 4.8 14.8 4 16.5 4 19.6 4 22 6.5 22 9.5c0 4.9-5.4 8.8-9.4 11.3-.2.1-.4.2-.6.2z"/></svg></span>
+      <span>SafeConnection Admin</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="admin.html" class="ativo">Voluntários pendentes</a></li>
+      </ul>
+    </nav>
+    <div class="area-usuario">
+      <span id="nome-admin-navbar">Olá!</span>
+      <button class="btn-sair" id="btn-sair-admin">Sair</button>
+    </div>
+  </header>
+
+  <main class="pagina-menu">
+    <div class="conteudo-menu pagina-lista">
+
+      <div class="saudacao">
+        <h1>Aprovar voluntários</h1>
+        <p>Analise e aprove os cadastros de voluntários antes deles poderem atender.</p>
+      </div>
+
+      <div class="aviso-admin">
+        Acesso protegido por login de administrador. Ainda vale lembrar: antes do site ir pro ar publicamente, essa área vai precisar de proteções extras (como limite de tentativas de login e permissões por nível de acesso).
+      </div>
+
+      <div id="lista-pendentes">Carregando...</div>
+
+      <h2 class="secao-titulo" style="margin-top:32px;">Consultas agendadas</h2>
+      <p class="vazio-lista">Marque como realizada para o paciente poder avaliar o atendimento.</p>
+      <div id="lista-consultas-admin">Carregando...</div>
+
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/admin-sessao.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>
